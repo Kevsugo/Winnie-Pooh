@@ -1,0 +1,4 @@
+numpy
+pyserial
+pyqtgraph>=0.13
+PyQt5
